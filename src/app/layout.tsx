@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: "Bookmark",
     images: [
       {
-        url: "https://wolf-bookmark.vercel.app/Facebook-OG.png",
+        url: "https://wolf-bookmark.vercel.app/screenshot/Facebook-OG.png",
         width: 1200,
         height: 630,
         alt: "Bookmark Manager Preview",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Bookmark | Simple Bookmark Manager",
     description: "Organize, save, and access your favorite links easily with Bookmark.",
-    images: ["https://wolf-bookmark.vercel.app/twitter-OG.png"],
+    images: ["https://wolf-bookmark.vercel.app/screenshot/twitter-OG.png"],
     creator: "@wolf_R00T",
   },
 };
