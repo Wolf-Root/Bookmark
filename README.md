@@ -2,13 +2,9 @@
 
 A clean and responsive landing page for a bookmark manager. This project is **frontEnd** only (no functionality), built with **Next.js**, **Tailwind CSS**, and **MUI (Material-UI)**, enhanced with **GSAP Animations** for smooth interactions.
 
-### Light Mode
+### Preview
 
-![Light Mode Desktop](public/screenshot/Light-Mode.png)
-
-### Dark Mode
-
-![Light Mode Desktop](public/screenshot/Dark-Mode.png)
+![Preview](public/Preview/Github-Cover-Image.png)
 
 [![License: MIT](https://img.shields.io/badge/MIT-green?style=for-the-badge)](https://opensource.org/licenses/MIT)
 ![Next.js](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -28,8 +24,7 @@ A clean and responsive landing page for a bookmark manager. This project is **fr
 ## Table of Contents
 
 - [Simple Bookmark Landing Page](#simple-bookmark-landing-page)
-    - [Light Mode](#light-mode)
-    - [Dark Mode](#dark-mode)
+    - [Preview](#preview)
   - [Table of Contents](#table-of-contents)
   - [About](#about)
   - [Features](#features)
